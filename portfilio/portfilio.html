@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Iyed Arfaoui – Graphic Designer Portfolio</title>
+     <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background: #0c0f16; color: white; scroll-behavior: smooth; }
+
+        nav { width: 100%; padding: 20px 50px; display: flex; justify-content: space-between;
+              align-items: center; position: fixed; top: 0; z-index: 10;
+              background: rgba(0,0,0,0.7); backdrop-filter: blur(10px); }
+        nav a { color: white; margin-left: 25px; text-decoration: none; font-weight: 500; transition: .3s; }
+        nav a:hover { color: #0ea5e9; }
+
+        .section { padding: 120px 50px; max-width: 1200px; margin: auto; }
+
+        /* HOME */
+        #home { height: 100vh; display: flex; align-items: center; }
+        #home h1 { font-size: 55px; font-weight: 700; }
+        #home p { font-size: 18px; margin-top: 15px; max-width: 550px; }
+        .cta-btn {
+            margin-top: 25px; padding: 12px 25px; border: none; background: #0ea5e9;
+            color: white; border-radius: 6px; cursor: pointer; font-size: 17px; font-weight: 600;
+            transition: .3s;
+        }
+        .cta-btn:hover { transform: scale(1.05); background: #0284c7; }
+
+        /* ABOUT / TITLES */
+        #about h2, #services h2, #portfolio h2, #blogs h2, #contact h2 {
+            font-size: 40px; margin-bottom: 20px;
+            border-left: 4px solid #0ea5e9; padding-left: 15px;
+        }
+        #about p { max-width: 760px; line-height: 1.7; }
+
+        /* SERVICES */
+        .services-boxes { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; }
+        .service {
+            background: #111520; padding: 25px; border-radius: 10px; border: 1px solid #1f2937;
+            transition: .3s;
+        }
+        .service:hover { transform: translateY(-7px); border-color: #0ea5e9; }
+        .service h3 { margin-bottom: 10px; color: #0ea5e9; }
+
+        /* PORTFOLIO - LOGO FOCUSED */
+        .portfolio-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 25px; }
+        .logo-card {
+            background: linear-gradient(180deg, #0f141d 0%, #0b0e13 100%);
+            border-radius: 12px; overflow: hidden; border: 1px solid #1f2937; padding: 18px;
+            display: flex; flex-direction: column; align-items: center; gap: 12px;
+            transition: transform .25s, box-shadow .25s, border-color .25s;
+        }
+        .logo-card:hover { transform: translateY(-8px); box-shadow: 0 10px 30px rgba(2,6,23,0.6); border-color: #0ea5e9; }
+        .logo-thumb {
+            width: 140px; height: 140px; border-radius: 12px; display:flex; align-items:center; justify-content:center;
+            background: #0b1220; border: 1px solid rgba(255,255,255,0.03);
+        }
+        .logo-thumb img { max-width: 85%; max-height: 85%; object-fit: contain; display:block; }
+        .logo-title { font-weight: 600; font-size: 18px; text-align:center; }
+        .logo-sub { font-size: 13px; color: #9ca3af; text-align:center; }
+
+        /* BLOG */
+        .blog-card { background: #111520; padding: 20px; border-radius: 10px; border: 1px solid #1f2937; transition: .3s; }
+        .blog-card:hover { transform: translateY(-6px); border-color: #0ea5e9; }
+        .blog-card h3 { margin-bottom: 10px; }
+
+        /* CONTACT */
+        form { display: grid; gap: 15px; max-width: 500px; }
+        input, textarea {
+            padding: 12px; background: #0f141d; border: 1px solid #1f2937; color: white;
+            border-radius: 6px; resize: none;
+        }
+        button { padding: 12px; background: #0ea5e9; border: none; border-radius: 6px;
+                 font-size: 17px; color: white; cursor: pointer; transition: .3s; }
+        button:hover { background: #0284c7; }
+        footer { text-align: center; padding: 30px; margin-top: 40px; color: #9ca3af; }
+
+        /* Responsive tweaks */
+        @media (max-width:600px) {
+            nav { padding: 14px 18px; }
+            .section { padding: 100px 20px; }
+            #home h1 { font-size: 34px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <h2 style="color:#0ea5e9;">Iyed Arfaoui</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#blogs">Blogs</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home" class="section">
+        <div>
+            <h1>Hi, I’m <span style="color:#0ea5e9;">Iyed Arfaoui</span></h1>
+            <p>Professional Graphic Designer specializing in logo & brand identity — clean, memorable and strategic logos for businesses and creators.</p>
+            <a href="#portfolio"><button class="cta-btn">See Logo Work</button></a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>
+            I craft logos and visual identities that communicate a brand's core personality clearly and memorably.
+            Every logo I design balances aesthetics with strategy so it works across digital and print.
+        </p>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+        <h2>Services</h2>
+        <div class="services-boxes">
+            <div class="service">
+                <h3>Custom Logo Design</h3>
+                <p>Unique logo marks, wordmarks, and emblems tailored to your brand's voice.</p>
+            </div>
+            <div class="service">
+                <h3>Brand Kit</h3>
+                <p>Color palettes, typography, usage guides and variations for consistent branding.</p>
+            </div>
+            <div class="service">
+                <h3>Logo Refresh</h3>
+                <p>Modernize existing logos while keeping brand recognition intact.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO (ONLY LOGO DESIGN) -->
+    <section id="portfolio" class="section">
+        <h2>Portfolio — Logo Design</h2>
+
+        <div class="portfolio-grid">
+
+            <div class="logo-card">
+                <div class="logo-thumb">
+                    <!-- replace with your logo image path -->
+                    <img src="Paranoid.png" alt="Logo 1">
+                </div>
+                <div class="logo-title">oswald</div>
+                <div class="logo-sub">Minimal emblem + wordmark — hospitality brand</div>
+            </div>
+
+            <div class="logo-card">
+                <div class="logo-thumb">
+                    <img src="p.png" alt="Logo 2">
+                </div>
+                <div class="logo-title">iyedd</div>
+                <div class="logo-sub">logo for video editor </div>
+            </div>
+
+            <div class="logo-card">
+                <div class="logo-thumb">
+                    <img src="Smile Everyday More - Tshirt Tech Pack Sheet (3).png" alt="Logo 3">
+                </div>
+                <div class="logo-title">my Logo</div>
+                <div class="logo-sub">like a company copyright or sticker</div>
+            </div>
+
+            <div class="logo-card">
+                <div class="logo-thumb">
+                    <img src="iyed._upscayl_4x_upscayl-standard-4x.png" alt="Logo 4">
+                </div>
+                <div class="logo-title">script lab</div>
+                <div class="logo-sub">a logo for a company of freelance</div>
+            </div>
+
+            <div class="logo-card">
+                <div class="logo-thumb">
+                    <img src="584743597_1184987210361674_8281513187169390273_n.png" alt="Logo 5">
+                </div>
+                <div class="logo-title">waamithe</div>
+                <div class="logo-sub">our company of digital services</div>
+            </div>
+
+            <div class="logo-card">
+                <div class="logo-thumb">
+                    <img src="Monochrome Y2k Style Typography Logo.png" alt="Logo 6">
+                </div>
+                <div class="logo-title">holovibe Logo</div>
+                <div class="logo-sub">monochrome y2k style Typography Logo</div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BLOG -->
+    <section id="blogs" class="section">
+        <h2>Blogs</h2>
+        <div class="portfolio-grid">
+            <div class="blog-card">
+                <h3>How to Choose a Logo Style</h3>
+                <p>Quick guide to picking wordmark, emblem, or monogram for your business.</p>
+            </div>
+            <div class="blog-card">
+                <h3>Logo Usage: Dos & Don'ts</h3>
+                <p>Simple rules to keep your logo consistent across platforms.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+  <section id="contact" class="section">
+  <h2>Contact Me</h2>
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <textarea id="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+  <p id="response"></p>
+</section>
+
+
+    <footer>
+        © 2025 — Designed by <span style="color:#0ea5e9;">Iyed Arfaoui</span>
+    </footer>
+     <script src="script.js"></script>
+     <script src="server.js"></script>
+</body>
+</html>
